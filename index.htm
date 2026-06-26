@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKS Interaktif: XAI dan Privasi PPDB Kelas XI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8fafc; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .lks-card { background: white; border-top: 5px solid #0f766e; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); padding: 40px; margin-top: 30px; margin-bottom: 30px; }
+        .header-title { color: #0f766e; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+        .section-title { color: #111827; border-left: 4px solid #14b8a6; padding-left: 10px; margin-top: 25px; margin-bottom: 15px; font-weight: 600; }
+        .system-box { border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; background-color: #f1f5f9; height: 100%; }
+        .system-title { font-weight: 700; margin-bottom: 10px; }
+        .black-box-title { color: #dc2626; }
+        .xai-title { color: #16a34a; }
+        .form-label { font-weight: 600; color: #374151; }
+        textarea { resize: none; }
+        @media print {
+            .no-print { display: none; }
+            body { background: white; }
+            .lks-card { box-shadow: none; padding: 0; margin: 0; border: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div id="lks-content" class="lks-card">
+                
+                <div class="text-center mb-4">
+                    <h2 class="header-title">LEMBAR KERJA SISWA (LKS) DIGITAL</h2>
+                    <h5 class="text-muted">Mata Pelajaran: Koding & Kecerdasan Artifisial (KA)</h5>
+                    <h6 class="text-secondary">Topik: Black Box AI vs XAI, Keamanan & Privasi PPDB — Kelas XI SMA</h6>
+                </div>
+                <hr>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <label class="form-label">Nama Lengkap:</label>
+                        <input type="text" class="form-control" placeholder="Ketik nama Anda di sini...">
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label">Kelas:</label>
+                        <input type="text" class="form-control" placeholder="XI - ...">
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label">Tanggal:</label>
+                        <input type="date" class="form-control">
+                    </div>
+                </div>
+
+                <h4 class="section-title">Bagian 1: Eksperimen Transparansi Kelulusan PPDB Berbasis AI</h4>
+                <p>Sebuah SMA Unggulan menggunakan sistem Kecerdasan Artifisial bernama <strong>SmartEnroll-AI</strong> untuk menyeleksi ribuan pendaftar siswa baru secara otomatis berdasarkan nilai rapor, zonasi, prestasi, dan tes bakat. Perhatikan simulasi pengumuman hasil seleksi pada dua jenis sistem berikut:</p>
+                
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <div class="system-box">
+                            <h5 class="system-title black-box-title">Sistem A: Black Box AI</h5>
+                            <p class="small text-muted">Sistem memproses seluruh data pendaftar secara tertutup tanpa memaparkan rincian pembobotan nilainya.</p>
+                            <div class="p-3 bg-white border text-center rounded">
+                                <span class="badge bg-danger mb-2">HASIL SELEKSI PPDB</span>
+                                <h5 class="text-dark font-monospace">STATUS: TIDAK LULUS</h5>
+                                <p class="text-muted small mb-0">Sistem telah menentukan Anda tidak memenuhi syarat kelulusan. Alasan penolakan bersifat rahasia enkripsi internal AI.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="system-box">
+                            <h5 class="system-title xai-title">Sistem B: Explainable AI (XAI)</h5>
+                            <p class="small text-muted">Sistem memproses data secara terbuka, menjabarkan kalkulasi poin, serta menampilkan batas minimum kelulusan.</p>
+                            <div class="p-3 bg-white border rounded">
+                                <div class="text-center">
+                                    <span class="badge bg-danger mb-2">HASIL SELEKSI PPDB</span>
+                                    <h5 class="text-dark font-monospace">STATUS: TIDAK LULUS</h5>
+                                </div>
+                                <div class="mt-2 small text-secondary">
+                                    <strong>Analisis Parameter Nilai Anda:</strong><br>
+                                    - Poin Akademik/Rapor: 88 (Passing Grade: 85) <span class="text-success">✔</span><br>
+                                    - Jarak Zonasi Rumah: 7 Km (Maksimal: 5 Km) <span class="text-danger">❌</span><br>
+                                    - Total Skor Anda: 310 Poin | <strong>Batas Kelulusan: 325 Poin</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">1. Jika Anda adalah orang tua calon siswa yang dinyatakan tidak lulus, sistem mana yang meminimalisir rasa curiga terhadap kecurangan atau nepotisme pihak sekolah? Jelaskan mengapa transparansi algoritma (XAI) penting dalam dunia pendidikan!</label>
+                    <textarea class="form-control" rows="3" placeholder="Tulis analisis Anda tentang pentingnya penjelasan sistem AI bagi calon siswa baru..."></textarea>
+                </div>
+
+
+                <h4 class="section-title">Bagian 2: Proteksi Dokumen Sensitif Siswa Baru</h4>
+                <p>Dalam proses pendaftaran sekolah, calon siswa mengunggah dokumen penting yang sangat rahasia (seperti Kartu Keluarga, Akta Kelahiran, NISN, hingga dokumen penghasilan orang tua). Data ini dikelola oleh AI untuk menentukan kelayakan.</p>
+                
+                <div class="card bg-light p-3 mb-4">
+                    <h6 class="fw-bold text-dark">🔐 Prinsip Proteksi Data PPDB:</h6>
+                    <ul>
+                        <li><strong>Enkripsi:</strong> Melindungi data dokumen siswa saat ditransfer ke server agar tidak bisa dibajak oleh pihak luar yang ingin mencuri identitas anak di bawah umur.</li>
+                        <li><strong>Autentikasi:</strong> Memastikan hanya akun resmi milik calon siswa dan panitia seleksi sekolah yang sah yang dapat melihat atau mengubah data berkas pendaftaran tersebut.</li>
+                    </ul>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">2. Pada Sistem B (XAI), rincian data pribadi calon siswa dipaparkan dengan jelas di layar. Mengapa penerapan enkripsi data dan protokol HTTPS yang aman pada situs pengumuman kelulusan ini menjadi sangat krusial?</label>
+                    <textarea class="form-control" rows="3" placeholder="Hubungkan dengan risiko kebocoran data anak-anak atau penyalahgunaan data keluarga jika tidak dienkripsi..."></textarea>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">3. Rancanglah sistem autentikasi yang harus dilalui oleh panitia sekolah (guru/operator) sebelum mereka diizinkan oleh sistem AI untuk mengubah status kelulusan atau memvalidasi berkas siswa agar terhindar dari manipulasi nilai internal!</label>
+                    <textarea class="form-control" rows="3" placeholder="Rancang metode keamanan aksesnya (misal: penggunaan tanda tangan digital terverifikasi atau sistem 2FA khusus)..."></textarea>
+                </div>
+
+
+                <h4 class="section-title">Bagian 3: Kesimpulan & Refleksi Guru-Siswa</h4>
+                <div class="mb-3">
+                    <label class="form-label">4. AI membantu sekolah mempercepat proses seleksi ribuan berkas dalam hitungan detik. Namun, mengapa faktor kemanusiaan seperti menjaga privasi anak (Keamanan) dan memberikan alasan yang transparan mengapa mereka tidak diterima (XAI) tetap menjadi tanggung jawab utama seorang programmer AI?</label>
+                    <textarea class="form-control" rows="4" placeholder="Tuliskan pandangan filosofis dan etis Anda sebagai pengembang AI masa depan..."></textarea>
+                </div>
+
+                <div class="text-center mt-5 no-print">
+                    <button onclick="window.print()" class="btn btn-teal btn-lg px-5 text-white shadow-sm" style="background-color: #0f766e;">
+                        💾 Unduh Hasil Jawaban LKS (PDF)
+                    </button>
+                    <p class="text-muted small mt-2">Pastikan orientasi cetak diatur ke <strong>Portrait</strong> dan opsi cetak latar belakang (*Background graphics*) dicentang pada setelan cetak.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
